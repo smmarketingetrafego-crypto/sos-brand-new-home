@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- The SOS landing page is a static site in public/ (index.html, css, js, assets, data); "/" redirects to /index.html. Why: imported as-is from the user's static site; the admin panel was left out because it needed the old Python server.
