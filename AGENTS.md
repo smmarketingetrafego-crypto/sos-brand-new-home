@@ -30,3 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - The SOS landing page is a static site in public/ (index.html, css, js, assets, data); "/" redirects to /index.html. Why: imported as-is from the user's static site; the admin panel was left out because it needed the old Python server.
+
+- Static-page brand images use URLs from committed Lovable Assets pointers; favicons remain real PNG files in public/. Why: keep uploaded media off the repository while supporting browser icon discovery.

@@ -629,7 +629,7 @@ function getDefaultSiteData() {
       dismissText: "Continuar navegando no site"
     },
     footer: {
-      logoUrl: "assets/logo-header.png",
+      logoUrl: "/__l5e/assets-v1/f6e637a3-a9ed-4c24-a6b4-bcd1c8b86df9/sos-official-dark.png",
       slogan: "Mais que uma proteção, um cuidado!",
       text: "A SOS Proteção Veicular oferece segurança automotiva completa, sem burocracia, com assistência 24h e abrangência nacional. Cuidamos do seu patrimônio com a seriedade e o respeito que você merece.",
       instagramUrl: "https://www.instagram.com/sos_protecaoveicular/",
